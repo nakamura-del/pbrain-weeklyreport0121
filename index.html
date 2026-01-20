@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>P-Brain 全国データ｜週間レポート TOP15（2026-01-12〜01-18）</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    :root{
+      --bg:#0b0f19;
+      --card:#121a2a;
+      --text:#e7eefc;
+      --muted:#9fb0d0;
+      --line:rgba(255,255,255,.08);
+      --accent:#5aa9ff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:radial-gradient(ellipse at top,#0f172a 0%,#020617 70%);
+      color:var(--text);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
+    }
+    .container{max-width:1400px;margin:0 auto;padding:24px}
+    h1{margin:0 0 6px;font-size:22px}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:18px}
+
+    .card{
+      background:linear-gradient(180deg,#0b1220 0%,#020617 100%);
+      border-radius:14px;
+      padding:18px;
+      box-shadow:0 0 0 1px rgba(148,163,184,.12),0 20px 40px rgba(0,0,0,.6);
+      margin-bottom:20px;
+      overflow:hidden;
+    }
+    .card h2{margin:0 0 10px;font-size:16px}
+
+    /* KPI */
+    .kpi{
+      display:grid;
+      grid-template-columns: repeat(5, minmax(0,1fr));
+      gap:10px;
+      margin:10px 0 14px;
+    }
+    .kpi-item{
+      background:rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:12px;
+      padding:10px 12px;
+      text-align:center;
+    }
+    .kpi-item .label{font-size:12px;color:var(--muted);line-height:1.1}
+    .kpi-item .value{
+      font-size:18px;
+      font-weight:700;
+      margin-top:6px;
+      line-height:1.0;
+      font-variant-numeric: tabular-nums;
+      white-space:nowrap;
+    }
+
+    /* KPI→ランキングの間に入れる見出し */
+    .rank-title{
+      margin: 6px 0 10px;
+      padding-top: 6px;
+      font-size:14px;
+      font-weight:800;
+      letter-spacing:.02em;
+      color:#cfe0ff;
+    }
+
+    /* Table */
+    .table-wrap{overflow:auto}
+    table{width:100%;border-collapse:collapse;font-size:13px;min-width:1200px}
+    thead th{
+      position:sticky;top:0;z-index:1;
+      background:#111827;
+      color:#cfe0ff;
+      padding:10px 8px;
+      border-bottom:1px solid #1f2937;
+      text-align:center;
+      white-space:nowrap;
+    }
+    tbody td{
+      padding:9px 8px;
+      border-bottom:1px solid rgba(255,255,255,.08);
+      white-space:nowrap;
+      text-align:right;
+    }
+    tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+    tbody tr:hover{background:rgba(148,163,184,.06)}
+    td.left{text-align:left}
+    td.center{text-align:center}
+    .footer{
+      text-align:center;
+      color:var(--muted);
+      font-size:12px;
+      margin-top:18px;
+    }
+
+    /* ===== スマホ最適化 ===== */
+    @media (max-width: 768px){
+      .container{padding:18px}
+      .kpi{grid-template-columns: repeat(2, minmax(0,1fr));}
+      .kpi-item .value{font-size:20px}
+      table{min-width:980px}
+    }
+    @media (max-width: 430px){
+      .kpi{grid-template-columns: 1fr;}
+      .kpi-item{padding:12px 14px}
+      .kpi-item .value{font-size:22px}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>P-Brain 全国データ 週間レポート TOP15</h1>
+    <div class="meta">期間：2026年1月12日〜2026年1月18日 ｜ 経過週：表示値 −1 ｜ 全国集計</div>
+
+    <!-- 20円スロット -->
+    <div class="card">
+      <!-- 変更①：TOP15 → 全体平均 -->
+      <h2>20円スロット 全体平均</h2>
+
+      <div class="kpi">
+        <div class="kpi-item"><div class="label">打込</div><div class="value">9,851</div></div>
+        <div class="kpi-item"><div class="label">玉単価</div><div class="value">2.867</div></div>
+        <div class="kpi-item"><div class="label">玉利</div><div class="value">0.353</div></div>
+        <div class="kpi-item"><div class="label">台売上</div><div class="value">28,247</div></div>
+        <div class="kpi-item"><div class="label">台粗利</div><div class="value">3,477</div></div>
+      </div>
+
+      <!-- 追加②：ランキング上部に TOP15 見出しを差し込み -->
+      <div class="rank-title">20円スロット TOP15</div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>順位</th>
+              <th>機種タイプ</th>
+              <th>機種</th>
+              <th>発売日</th>
+              <th>経過週</th>
+              <th>打込</th>
+              <th>玉利</th>
+              <th>台粗利</th>
+              <th>打込シェア</th>
+              <th>台売上シェア</th>
+              <th>台粗利シェア</th>
+              <th>台数シェア</th>
+              <th>台売上</th>
+              <th>玉単価</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="center">1</td><td class="left">スマスロ ART/AT</td><td class="left">Lスマスロ北斗の拳 転生の章2 MW</td><td class="center">2026/01/04</td><td class="center">2</td><td>21,060</td><td>0.451</td><td>9,489</td><td>8.99%</td><td>10.75%</td><td>11.48%</td><td>4.21%</td><td>72,197</td><td>3.428</td></tr>
+            <tr><td class="center">2</td><td class="left">スマスロ ART/AT</td><td class="left">Lパチスロ鉄拳6YD01H</td><td class="center">2026/01/04</td><td class="center">2</td><td>18,646</td><td>0.562</td><td>10,471</td><td>3.48%</td><td>4.32%</td><td>5.54%</td><td>1.84%</td><td>66,310</td><td>3.556</td></tr>
+            <tr><td class="center">3</td><td class="left">３０φAタイプ</td><td class="left">SBニューキングハナハナVPA-30</td><td class="center">2026/01/04</td><td class="center">2</td><td>16,140</td><td>0.124</td><td>2,007</td><td>1.18%</td><td>0.73%</td><td>0.41%</td><td>0.72%</td><td>28,908</td><td>1.791</td></tr>
+            <tr><td class="center">4</td><td class="left">スマスロ Aタイプ</td><td class="left">LB不二子M2</td><td class="center">2025/12/21</td><td class="center">4</td><td>15,073</td><td>0.267</td><td>4,025</td><td>0.33%</td><td>0.22%</td><td>0.25%</td><td>0.22%</td><td>29,070</td><td>1.929</td></tr>
+            <tr><td class="center">5</td><td class="left">スマスロ ART/AT</td><td class="left">Lスマスロ化物語KH</td><td class="center">2025/12/07</td><td class="center">6</td><td>14,781</td><td>0.479</td><td>7,087</td><td>2.18%</td><td>2.37%</td><td>2.96%</td><td>1.45%</td><td>46,256</td><td>3.129</td></tr>
+            <tr><td class="center">6</td><td class="left">スマスロ ART/AT</td><td class="left">L無職転生〜異世界行ったら本気だす〜NM</td><td class="center">2025/12/21</td><td class="center">4</td><td>14,684</td><td>0.482</td><td>7,080</td><td>0.78%</td><td>0.93%</td><td>1.07%</td><td>0.52%</td><td>49,974</td><td>3.403</td></tr>
+            <tr><td class="center">7</td><td class="left">スマスロ ART/AT</td><td class="left">L東京喰種CT</td><td class="center">2025/02/02</td><td class="center">50</td><td>13,168</td><td>0.425</td><td>5,594</td><td>4.58%</td><td>6.15%</td><td>5.51%</td><td>3.42%</td><td>50,767</td><td>3.855</td></tr>
+            <tr><td class="center">8</td><td class="left">ジャグラー</td><td class="left">SマイジャグラーV KD</td><td class="center">2021/12/05</td><td class="center">215</td><td>13,084</td><td>0.197</td><td>2,574</td><td>11.00%</td><td>6.67%</td><td>6.13%</td><td>8.28%</td><td>22,746</td><td>1.738</td></tr>
+            <tr><td class="center">9</td><td class="left">スマスロ ART/AT</td><td class="left">L黄門ちゃま天2</td><td class="center">2024/09/01</td><td class="center">72</td><td>12,226</td><td>0.192</td><td>2,352</td><td>0.01%</td><td>0.01%</td><td>0.00%</td><td>0.01%</td><td>40,745</td><td>3.333</td></tr>
+            <tr><td class="center">10</td><td class="left">３０φART/AT</td><td class="left">S/沖ドキ！BLACK/XA</td><td class="center">2024/12/01</td><td class="center">59</td><td>11,652</td><td>0.587</td><td>6,838</td><td>1.27%</td><td>1.67%</td><td>2.11%</td><td>1.07%</td><td>44,083</td><td>3.783</td></tr>
+            <tr><td class="center">11</td><td class="left">３０φAタイプ</td><td class="left">Sドラゴンハナハナ〜閃光〜SP-30</td><td class="center">2023/12/17</td><td class="center">109</td><td>11,451</td><td>0.112</td><td>1,284</td><td>0.61%</td><td>0.33%</td><td>0.19%</td><td>0.53%</td><td>17,499</td><td>1.528</td></tr>
+            <tr><td class="center">12</td><td class="left">スマスロ Aタイプ</td><td class="left">LB-ニューハナハナVPF</td><td class="center">2026/01/04</td><td class="center">2</td><td>11,398</td><td>0.320</td><td>3,653</td><td>0.23%</td><td>0.16%</td><td>0.21%</td><td>0.20%</td><td>22,082</td><td>1.937</td></tr>
+            <tr><td class="center">13</td><td class="left">３０φAタイプ</td><td class="left">SキングハナハナSP-30</td><td class="center">2023/03/19</td><td class="center">148</td><td>11,275</td><td>0.153</td><td>1,721</td><td>2.28%</td><td>1.31%</td><td>0.99%</td><td>1.99%</td><td>18,629</td><td>1.652</td></tr>
+            <tr><td class="center">14</td><td class="left">スマスロ ART/AT</td><td class="left">L革命機ヴァルヴレイヴ2jF</td><td class="center">2025/11/03</td><td class="center">10</td><td>11,107</td><td>0.332</td><td>3,692</td><td>3.54%</td><td>4.87%</td><td>3.33%</td><td>3.14%</td><td>43,836</td><td>3.947</td></tr>
+            <tr><td class="center">15</td><td class="left">スマスロ Aタイプ</td><td class="left">LB/シェイクボーナストリガー/A1</td><td class="center">2025/10/19</td><td class="center">13</td><td>10,992</td><td>0.337</td><td>3,708</td><td>0.39%</td><td>0.32%</td><td>0.37%</td><td>0.35%</td><td>25,688</td><td>2.337</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 4円パチンコ -->
+    <div class="card">
+      <!-- 変更③：TOP15 → 全体平均 -->
+      <h2>4円パチンコ 全体平均</h2>
+
+      <div class="kpi">
+        <div class="kpi-item"><div class="label">打込</div><div class="value">12,137</div></div>
+        <div class="kpi-item"><div class="label">玉単価</div><div class="value">2.058</div></div>
+        <div class="kpi-item"><div class="label">玉利</div><div class="value">0.335</div></div>
+        <div class="kpi-item"><div class="label">台売上</div><div class="value">24,972</div></div>
+        <div class="kpi-item"><div class="label">台粗利</div><div class="value">4,060</div></div>
+      </div>
+
+      <!-- 追加④：ランキング上部に TOP15 見出しを差し込み -->
+      <div class="rank-title">4円パチンコ TOP15</div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>順位</th><th>機種タイプ</th><th>機種</th><th>発売日</th><th>経過週</th>
+              <th>打込</th><th>玉利</th><th>台粗利</th>
+              <th>打込シェア</th><th>台売上シェア</th><th>台粗利シェア</th><th>台数シェア</th>
+              <th>台売上</th><th>玉単価</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="center">1</td><td class="left">スマパチ</td><td class="left">eようこそ実力主義の教室へMA</td><td class="center">2026/01/04</td><td class="center">2</td><td>31,603</td><td>0.326</td><td>10,289</td><td>0.78%</td><td>0.88%</td><td>0.76%</td><td>0.30%</td><td>72,745</td><td>2.302</td></tr>
+            <tr><td class="center">2</td><td class="left">スマパチ</td><td class="left">e新世紀エヴァンゲリオン17はじまりの記憶R</td><td class="center">2025/12/21</td><td class="center">4</td><td>29,451</td><td>0.333</td><td>9,799</td><td>11.90%</td><td>13.70%</td><td>11.83%</td><td>4.91%</td><td>69,766</td><td>2.369</td></tr>
+            <tr><td class="center">3</td><td class="left">スマパチ</td><td class="left">e/吉宗極乗3000ver/L06</td><td class="center">2026/01/04</td><td class="center">2</td><td>22,288</td><td>0.367</td><td>8,189</td><td>2.31%</td><td>2.58%</td><td>2.54%</td><td>1.26%</td><td>51,086</td><td>2.292</td></tr>
+            <tr><td class="center">4</td><td class="left">ミドル海</td><td class="left">P大海物語5スペシャルALTA</td><td class="center">2024/11/04</td><td class="center">62</td><td>20,902</td><td>0.144</td><td>3,006</td><td>3.95%</td><td>2.91%</td><td>1.70%</td><td>2.29%</td><td>31,723</td><td>1.518</td></tr>
+            <tr><td class="center">5</td><td class="left">スマパチ</td><td class="left">eソードアート・オンライン〜閃光の軌跡〜99Ver. K1</td><td class="center">2026/01/04</td><td class="center">2</td><td>20,821</td><td>0.291</td><td>6,051</td><td>0.60%</td><td>0.58%</td><td>0.52%</td><td>0.35%</td><td>40,981</td><td>1.968</td></tr>
+            <tr><td class="center">6</td><td class="left">スマパチ</td><td class="left">e北斗の拳11暴凶星SHEF</td><td class="center">2025/12/07</td><td class="center">6</td><td>20,205</td><td>0.398</td><td>8,038</td><td>5.19%</td><td>5.92%</td><td>6.17%</td><td>3.12%</td><td>47,462</td><td>2.349</td></tr>
+            <tr><td class="center">7</td><td class="left">スマパチ</td><td class="left">eゴジラ対エヴァンゲリオン2TR</td><td class="center">2026/01/04</td><td class="center">2</td><td>20,201</td><td>0.309</td><td>6,235</td><td>0.71%</td><td>0.80%</td><td>0.66%</td><td>0.43%</td><td>47,066</td><td>2.330</td></tr>
+            <tr><td class="center">8</td><td class="left">スマパチ</td><td class="left">e女神のカフェテラスJLZ</td><td class="center">2025/08/17</td><td class="center">22</td><td>19,650</td><td>0.402</td><td>7,898</td><td>1.36%</td><td>1.56%</td><td>1.63%</td><td>0.84%</td><td>46,547</td><td>2.369</td></tr>
+            <tr><td class="center">9</td><td class="left">スマパチ</td><td class="left">e東京喰種W</td><td class="center">2025/04/20</td><td class="center">39</td><td>19,556</td><td>0.289</td><td>5,662</td><td>7.43%</td><td>8.10%</td><td>6.43%</td><td>4.62%</td><td>43,847</td><td>2.242</td></tr>
+            <tr><td class="center">10</td><td class="left">スマパチ</td><td class="left">e大海物語5スペシャルELTA4</td><td class="center">2024/11/04</td><td class="center">62</td><td>18,795</td><td>0.070</td><td>1,320</td><td>0.23%</td><td>0.18%</td><td>0.05%</td><td>0.15%</td><td>30,072</td><td>1.600</td></tr>
+            <tr><td class="center">11</td><td class="left">スマパチ</td><td class="left">e牙狼12XX-MJ</td><td class="center">2025/08/03</td><td class="center">24</td><td>18,766</td><td>0.307</td><td>5,767</td><td>4.65%</td><td>5.28%</td><td>4.27%</td><td>3.01%</td><td>43,835</td><td>2.336</td></tr>
+            <tr><td class="center">12</td><td class="left">スマパチ</td><td class="left">e地獄少女7500Ver. RHZ</td><td class="center">2025/12/07</td><td class="center">6</td><td>17,877</td><td>0.403</td><td>7,203</td><td>0.92%</td><td>1.07%</td><td>1.11%</td><td>0.62%</td><td>42,710</td><td>2.389</td></tr>
+            <tr><td class="center">13</td><td class="left">ミドル海</td><td class="left">P大海物語5MTE2</td><td class="center">2023/02/05</td><td class="center">154</td><td>17,713</td><td>0.157</td><td>2,781</td><td>4.40%</td><td>3.45%</td><td>2.07%</td><td>3.02%</td><td>28,536</td><td>1.611</td></tr>
+            <tr><td class="center">14</td><td class="left">甘デジ</td><td class="left">PA清流物語4HBB</td><td class="center">2026/01/04</td><td class="center">2</td><td>17,556</td><td>0.222</td><td>3,898</td><td>0.14%</td><td>0.09%</td><td>0.09%</td><td>0.10%</td><td>24,159</td><td>1.376</td></tr>
+            <tr><td class="center">15</td><td class="left">ライト</td><td class="left">Pフィーバー彼女、お借りしますLR</td><td class="center">2026/01/04</td><td class="center">2</td><td>17,248</td><td>0.383</td><td>6,613</td><td>0.42%</td><td>0.41%</td><td>0.48%</td><td>0.29%</td><td>34,460</td><td>1.998</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="footer">© P-Brain Co., Ltd. All Rights Reserved.</div>
+  </div>
+</body>
+</html>
